@@ -4,6 +4,8 @@ A first-to-5 Rock Paper Scissors game against the Arduino, built and simulated i
 
 ![Circuit](images/circuit.png)
 
+**▶ Try it in your browser:** [Tinkercad simulation](https://www.tinkercad.com/things/7To6a9xlSwM-rockpaperscissors)
+
 ## How to play
 1. Start the simulation and open the **Serial Monitor**.
 2. Type `1` (Rock), `2` (Paper) or `3` (Scissors) and press Enter.
@@ -38,6 +40,9 @@ The decimal point (DP) isn't used. The LCD connects over I2C (SDA/SCL).
 - **`printResult()`** shows the round result ("You win with paper", "Opponent wins with rock", "Tie!") on the LCD.
 - **`resetGame()`** clears the scores and sets both displays to 0 at the start of each game.
 - The opponent's move comes from `rand()`, seeded with `analogRead(0)` so each game plays differently.
+
+## Running it
+Open the Tinkercad link above, click **Start Simulation**, and use the Serial Monitor.
 
 ## Author
 Safwan Zahid. Written December 2022.
